@@ -1,0 +1,11 @@
+{
+  "query": {
+    "profile": "hce-01",
+    "slot": "s",
+    "reviewer": "r",
+    "object": "o",
+    "revision": "v",
+    "property": "p"
+  },
+  "reviewer": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAmpCjn3ERnWBQY+0Y0MHWCuUYaZVEWXCzFuCDJREvNPI=\n-----END PUBLIC KEY-----\n"
+}

@@ -1,0 +1,62 @@
+{
+  "inputSha256": "3ff77f439fe866cdef3e4a9f86b14853db4288bcd3da35ca91f8af9833975e1b",
+  "contextSha256": "cfbf8dbc9707ff74b7bb6400fed423a3af8bf2e5b4f9ad315b16a7123961d216",
+  "answers": [
+    [
+      "conflict",
+      null
+    ],
+    [
+      "incomplete",
+      null
+    ],
+    [
+      "conflict",
+      null
+    ],
+    [
+      "incomplete",
+      null
+    ],
+    [
+      "incomparable",
+      null
+    ],
+    [
+      "supported",
+      8
+    ],
+    [
+      "supported",
+      8
+    ],
+    [
+      "incomplete",
+      null
+    ],
+    [
+      "incomplete",
+      null
+    ],
+    [
+      "incomplete",
+      null
+    ],
+    [
+      "incomplete",
+      null
+    ],
+    [
+      "incomplete",
+      null
+    ],
+    [
+      "incomplete",
+      null
+    ],
+    [
+      "conflict",
+      null
+    ]
+  ]
+}

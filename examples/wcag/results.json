@@ -1,0 +1,103 @@
+{
+  "pr": "https://github.com/w3c/wcag/pull/5317",
+  "review_revision": "dd51f160220cf525757524799268fdffeae27611",
+  "merge_revision": "d9b6a2ec409c93be48cc8bc222b7fb9496de36fe",
+  "merged_at": "2026-08-25T15:20:49Z",
+  "approvals": [
+    {
+      "id": 4959337379,
+      "submitted_at": "2026-08-18T09:10:26Z"
+    },
+    {
+      "id": 5009738038,
+      "submitted_at": "2026-08-24T15:40:32Z"
+    },
+    {
+      "id": 5018506020,
+      "submitted_at": "2026-08-25T11:47:53Z"
+    }
+  ],
+  "matching_files": 10,
+  "files": [
+    {
+      "path": "guidelines/relative-luminance.html",
+      "review_revision_blob": "07a54e67ab01f7fa0bf195c8f8d1a587514a4a49",
+      "merge_revision_blob": "07a54e67ab01f7fa0bf195c8f8d1a587514a4a49",
+      "review_sha256": "7a7b2d0707cb30f39555af8ec8f0d04a42d96bbaa5eb13240ad56e3cccef05d2",
+      "merge_sha256": "7a7b2d0707cb30f39555af8ec8f0d04a42d96bbaa5eb13240ad56e3cccef05d2",
+      "result": "same"
+    },
+    {
+      "path": "guidelines/sc/20/non-text-content.html",
+      "review_revision_blob": "ddf670b328d6545465ebf7543f64175c9160ae42",
+      "merge_revision_blob": "ddf670b328d6545465ebf7543f64175c9160ae42",
+      "review_sha256": "419067e843bad544b21f80c7536946c036b6148b8373247481ca0a461186a2c0",
+      "merge_sha256": "419067e843bad544b21f80c7536946c036b6148b8373247481ca0a461186a2c0",
+      "result": "same"
+    },
+    {
+      "path": "guidelines/sc/20/section-headings.html",
+      "review_revision_blob": "e7266e432f921312978f99e828d048a4f8ec7806",
+      "merge_revision_blob": "e7266e432f921312978f99e828d048a4f8ec7806",
+      "review_sha256": "0fb4945293ff63363822b50e34d665491ff819332e426068de7ed51bdeaac41d",
+      "merge_sha256": "0fb4945293ff63363822b50e34d665491ff819332e426068de7ed51bdeaac41d",
+      "result": "same"
+    },
+    {
+      "path": "guidelines/sc/20/timing-adjustable.html",
+      "review_revision_blob": "6c0c3f26c9ed5973cb2ff3154de6262a5921dfbd",
+      "merge_revision_blob": "6c0c3f26c9ed5973cb2ff3154de6262a5921dfbd",
+      "review_sha256": "963ffac6a5c064dbadd43c0d4d47b7a708facfe403ac99a184e8c977d7f1e9e0",
+      "merge_sha256": "963ffac6a5c064dbadd43c0d4d47b7a708facfe403ac99a184e8c977d7f1e9e0",
+      "result": "same"
+    },
+    {
+      "path": "guidelines/sc/21/content-on-hover-or-focus.html",
+      "review_revision_blob": "ce4a2d56d93f2b38bf29b98184fe870634d02d51",
+      "merge_revision_blob": "ce4a2d56d93f2b38bf29b98184fe870634d02d51",
+      "review_sha256": "24b5e41d5e16dc454cacb23d082ac3361dfee55029a578de9c251a4fb326946b",
+      "merge_sha256": "24b5e41d5e16dc454cacb23d082ac3361dfee55029a578de9c251a4fb326946b",
+      "result": "same"
+    },
+    {
+      "path": "guidelines/terms/20/contrast-ratio.html",
+      "review_revision_blob": "2a4a2cd7c85759e52dc9a4da21b77005571a8536",
+      "merge_revision_blob": "2a4a2cd7c85759e52dc9a4da21b77005571a8536",
+      "review_sha256": "c279bc2f5dd510c7bc4a7a35d52004725e0bc5261ec13ee40680aa2d4510a6a2",
+      "merge_sha256": "c279bc2f5dd510c7bc4a7a35d52004725e0bc5261ec13ee40680aa2d4510a6a2",
+      "result": "same"
+    },
+    {
+      "path": "guidelines/terms/20/process.html",
+      "review_revision_blob": "54731d57b643c510fceb6ee59385dd497263d913",
+      "merge_revision_blob": "54731d57b643c510fceb6ee59385dd497263d913",
+      "review_sha256": "42bc00c7a9e090b703361928947c7ab44ecd125ea8113681f951793c428e65eb",
+      "merge_sha256": "42bc00c7a9e090b703361928947c7ab44ecd125ea8113681f951793c428e65eb",
+      "result": "same"
+    },
+    {
+      "path": "guidelines/terms/20/relative-luminance.html",
+      "review_revision_blob": "df55d665c3fcf8bed1d54e5ce2212168ab36a129",
+      "merge_revision_blob": "df55d665c3fcf8bed1d54e5ce2212168ab36a129",
+      "review_sha256": "0af7b658142ba46d8913989b33ddfabd69b67a456b8ed704356fd12031a61f09",
+      "merge_sha256": "0af7b658142ba46d8913989b33ddfabd69b67a456b8ed704356fd12031a61f09",
+      "result": "same"
+    },
+    {
+      "path": "guidelines/terms/21/single-pointer.html",
+      "review_revision_blob": "4e1cb63f0c93460d0ceca791061a91df5b211673",
+      "merge_revision_blob": "4e1cb63f0c93460d0ceca791061a91df5b211673",
+      "review_sha256": "fb23ea4cf9636ff95bddf4f51f468c09a53b8c35074a1505ef17e35518549f2a",
+      "merge_sha256": "fb23ea4cf9636ff95bddf4f51f468c09a53b8c35074a1505ef17e35518549f2a",
+      "result": "same"
+    },
+    {
+      "path": "script/wcag.js",
+      "review_revision_blob": "7588c13583cb409809a634a3ea53b4667887f73b",
+      "merge_revision_blob": "7588c13583cb409809a634a3ea53b4667887f73b",
+      "review_sha256": "3cf589faf8e4fb689e7683a4498eb37f83739d472e0eaf62de4f559ab647157e",
+      "merge_sha256": "3cf589faf8e4fb689e7683a4498eb37f83739d472e0eaf62de4f559ab647157e",
+      "result": "same"
+    }
+  ]
+}
